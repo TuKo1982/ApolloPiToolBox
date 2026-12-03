@@ -144,6 +144,11 @@ write.
   internet: the package list and readmes always, the files of the categories you choose. Served
   as simple HTML pages for IBrowse / AWeb / Voyager and by anonymous read-only FTP, only when you
   switch it on ("Serve the mirror", off by default).
+- **Alerts on your phone (ntfy)**: Settings > Alerts. When the Pi reaches the internet it sends an
+  [ntfy](https://ntfy.sh) notification at the end of a long job (flash, card write, backup… with the
+  result), when the battery is low or empty, and when apolloupdate.com has a newer core for your
+  board. "New private topic" picks a long random topic; subscribe to it in the ntfy app, then
+  "Send a test". Off until a topic is set.
 - **SD card files**: click the SD chip at the top for a small file manager of the library.
 - **Status screen**: Pi address and WiFi (or the access point and its password), USB-Blaster,
   board, and during a job the step and progress. `DISPLAY=none` in `apollopi.txt` turns it off.
