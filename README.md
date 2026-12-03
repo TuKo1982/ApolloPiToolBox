@@ -11,7 +11,23 @@ Quartus; keep a library of cores per board on the SD card to reflash later; prep
 Please report problems in [Issues](../../issues) with the board, the core and what the page or
 the log said.
 
+## Screenshots
+
+| Flashing a core | Distro Flasher |
+|---|---|
+| ![Flasher](docs/screenshots/flasher-light.png) | ![Distro Flasher](docs/screenshots/distro-light.png) |
+| ![Flash in progress](docs/screenshots/flashing-light.png) | ![Distro Flasher, dark theme](docs/screenshots/distro-dark.png) |
+
+Workbench 3.1 theme, and the e-paper status screen (idle, then during a flash):
+
+![Workbench 3.1 theme](docs/screenshots/flasher-wb31.png)
+
+![E-paper status screen](docs/screenshots/epaper.png)
+
 ## Hardware
+
+To build one, see the bill of materials and assembly steps in [BOM.md](BOM.md).
+
 
 - Raspberry Pi Zero 2 W, 3, 3+, 4, 400, 5 or 500 (one arm64 image for all).
   Tested: Pi Zero 2 W.
