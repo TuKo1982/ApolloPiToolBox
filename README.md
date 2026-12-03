@@ -11,7 +11,7 @@ Quartus; keep a library of cores per board on the SD card to reflash later; prep
 
 *A Pi Zero 2 W with the 2.13" e-paper status screen and a PiSugar 3 battery, next to a USB-Blaster clone.*
 
-**Status: test release (0.5.0).** Downloads are on the [Releases](../../releases) page.
+**Current version: 0.5.1** (reference build). Downloads are on the [Releases](../../releases) page.
 Please report problems in [Issues](../../issues) with the board, the core and what the page or
 the log said.
 
@@ -81,7 +81,7 @@ supported but not tested yet: reports welcome.
 
 ## Installing
 
-1. Write `apollopitoolbox-0.5.0.img.xz` to a microSD card (8 GB or more) with Raspberry Pi
+1. Write `apollopitoolbox-<version>.img.xz` to a microSD card (8 GB or more) with Raspberry Pi
    Imager ("Use custom") or balenaEtcher.
 2. On the card's `APOLLOPI` partition, edit `apollopi.txt` with any text editor:
    `WIFI_SSID`, `WIFI_PASSWORD`, `WIFI_COUNTRY`. Optional: `WEB_PASSWORD`, `HOSTNAME`.
@@ -99,9 +99,12 @@ from a PC are listed too. Writing a newer image to the card later keeps this lib
 WiFi: WPA2 and WPA3. The WiFi chip of the Pi 3B and of many Zero 2 W cannot do WPA3: on those,
 the router must offer WPA2 (WPA2/WPA3 mode is fine).
 
-**Updating** from an earlier ApolloPiToolBox: Settings > ApolloPiToolBox > Install an update,
-with `apollopitoolbox-update-0.5.0.tar.gz` (the previous version is kept for a rollback). Writing
-the full image gives the new system parts too (exFAT, 7-Zip and zstd tools).
+**Updating**: from 0.5.1 on, Settings > System > **Check GitHub** finds a newer release, checks its
+package against the release's checksums and installs it (the previous version is kept for a
+rollback). From 0.5.0 or older: install `apollopitoolbox-update-0.5.1.tar.gz` once with
+Settings > System > Install a package file. The update package changes the application; the
+system programs (Linux, openFPGALoader, exFAT tools...) change only by writing the new image
+(the core library on the card is kept).
 
 ## Flashing a core
 
