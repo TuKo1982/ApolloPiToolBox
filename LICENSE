@@ -1,0 +1,25 @@
+ApolloPiToolBox
+Copyright (c) 2026 Renaud Schweingruber. All rights reserved.
+
+This licence covers ApolloPiToolBox's own parts: the web application (/usr/lib/vampflash in the
+image), its pages, themes and artwork, its scripts and its system configuration. Third-party
+components in the image keep their own licences: see THIRD-PARTY.md.
+
+1. You may download, install and use ApolloPiToolBox free of charge, for any purpose.
+2. You may give copies of the unmodified release files (the SD card image, the update package)
+   to others, free of charge, together with this licence.
+3. You may not modify, adapt, translate or decompile ApolloPiToolBox's own parts, nor distribute
+   modified copies of them, nor sell them, without written permission from the author.
+   Settings you make through the program or in apollopi.txt are not modifications.
+4. Nothing in this licence limits the rights that the licences of the third-party components
+   give you over those components.
+
+ApolloPiToolBox is provided "as is", without warranty of any kind, express or implied. Flashing an
+FPGA configuration device or writing a disk can make a board or a card unusable until it is
+recovered by other means (for example with Quartus and a USB-Blaster). In no event shall the
+author be liable for any claim, damage or other liability arising from the use of this software.
+
+Apollo, Vampire, ApolloOS and the board names are names of their respective owners.
+ApolloPiToolBox is not made by or affiliated with the Apollo Team. Workbench, AmigaOS, MagicWB,
+X-Copy and The Settlers are names of their respective owners: the page themes only evoke their
+look, are redrawn from scratch and contain no artwork taken from them.
