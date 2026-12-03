@@ -7,6 +7,10 @@ disk images to CF and SD cards, and can serve an offline copy of Aminet.
 Typical use: recover a board whose new core does not boot without walking to it with a PC and
 Quartus; keep a library of cores per board on the SD card to reflash later; prepare boot cards.
 
+[![ApolloPiToolBox: Pi Zero 2 W with the e-paper status screen and a USB-Blaster clone](docs/photos/apollopitoolbox-small.jpg)](docs/photos/apollopitoolbox.jpg)
+
+*A Pi Zero 2 W with the 2.13" e-paper status screen and a PiSugar 3 battery, next to a USB-Blaster clone.*
+
 **Status: test release (0.5.0).** Downloads are on the [Releases](../../releases) page.
 Please report problems in [Issues](../../issues) with the board, the core and what the page or
 the log said.

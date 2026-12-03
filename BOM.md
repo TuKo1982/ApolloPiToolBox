@@ -4,6 +4,8 @@ Everything is off the shelf: no soldering when the Pi comes with its header (Zer
 The reference build is a pocket unit: Pi Zero 2 W + e-paper screen + PiSugar 3 battery, the same
 stack as a "pwnagotchi", so the cases made for it fit.
 
+![The reference build](docs/photos/apollopitoolbox-small.jpg)
+
 ## Bill of materials
 
 ### Required
