@@ -13,16 +13,44 @@ the log said.
 
 ## Screenshots
 
-| Flashing a core | Distro Flasher |
+| Flashing a core | Distro Flasher (CF / SD cards) |
 |---|---|
 | ![Flasher](docs/screenshots/flasher-light.png) | ![Distro Flasher](docs/screenshots/distro-light.png) |
 | ![Flash in progress](docs/screenshots/flashing-light.png) | ![Distro Flasher, dark theme](docs/screenshots/distro-dark.png) |
 
-Workbench 3.1 theme, and the e-paper status screen (idle, then during a flash):
+| Tools: history, backups, compare | Settings |
+|---|---|
+| ![Tools](docs/screenshots/tools.png) | ![Settings](docs/screenshots/settings.png) |
 
-![Workbench 3.1 theme](docs/screenshots/flasher-wb31.png)
+| Serial output (V4 console) | WiFi and access point |
+|---|---|
+| ![Serial output](docs/screenshots/serial.png) | ![WiFi](docs/screenshots/wifi.png) |
+
+| SD card files | Aminet (offline copy) |
+|---|---|
+| ![SD card files](docs/screenshots/files.png) | ![Aminet](docs/screenshots/aminet.png) |
+
+The offline Aminet as an Amiga browser sees it (pages served by the Pi, plain HTML for IBrowse / AWeb):
+
+![Aminet mirror pages](docs/screenshots/aminet-mirror.png)
+
+### Themes
+
+Light, Dark, Workbench 1.3, Workbench 3.1, MagicWB, AmigaOS 4.1, X-Copy, The Settlers
+(full size: [light](docs/screenshots/theme-light.png), [dark](docs/screenshots/theme-dark.png),
+[wb13](docs/screenshots/theme-wb13.png), [wb31](docs/screenshots/theme-wb31.png),
+[magicwb](docs/screenshots/theme-wbmagic.png), [os41](docs/screenshots/theme-os41.png),
+[xcopy](docs/screenshots/theme-xcopy.png), [settlers](docs/screenshots/theme-kingdom.png)):
+
+![Themes](docs/screenshots/themes.png)
+
+### E-paper status screen
+
+Idle, then during a flash:
 
 ![E-paper status screen](docs/screenshots/epaper.png)
+
+Screenshots made with demo data (network, card, serial text).
 
 ## Hardware
 
