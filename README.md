@@ -11,7 +11,7 @@ Quartus; keep a library of cores per board on the SD card to reflash later; prep
 
 *A Pi Zero 2 W with the 2.13" e-paper status screen and a PiSugar 3 battery, next to a USB-Blaster clone.*
 
-**Current version: 0.5.2** (reference build). Downloads are on the [Releases](../../releases) page.
+**Current version: 0.5.3** (reference build). Downloads are on the [Releases](../../releases) page.
 Please report problems in [Issues](../../issues) with the board, the core and what the page or
 the log said.
 
