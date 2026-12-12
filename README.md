@@ -11,7 +11,7 @@ Quartus; keep a library of cores per board on the SD card to reflash later; prep
 
 *A Pi Zero 2 W with the 2.13" e-paper status screen and a PiSugar 3 battery, next to a USB-Blaster clone.*
 
-**Current version: 0.5.4** (reference build). Downloads are on the [Releases](../../releases) page.
+**Current version: 0.5.5** (reference build). Downloads are on the [Releases](../../releases) page.
 Please report problems in [Issues](../../issues) with the board, the core and what the page or
 the log said.
 
@@ -150,12 +150,12 @@ write.
   switch it on ("Serve the mirror", off by default).
 - **Alerts on your phone (ntfy)**: Settings > Alerts. When the Pi reaches the internet it sends an
   [ntfy](https://ntfy.sh) notification at the end of a long job (flash, card write, backup… with the
-  result), when the battery is low or empty, and when apolloupdate.com has a newer core for your
-  board. "New private topic" picks a long random topic; subscribe to it in the ntfy app, then
+  result), when the battery is low or empty, when apolloupdate.com has a newer core for your
+  board, and with the Pi's address after each start (tap it to open the page). "New private topic" picks a long random topic; subscribe to it in the ntfy app, then
   "Send a test". Off until a topic is set.
 - **SD card files**: click the SD chip at the top for a small file manager of the library.
 - **Status screen**: Pi address and WiFi (or the access point and its password), USB-Blaster,
-  board, and during a job the step and progress. `DISPLAY=none` in `apollopi.txt` turns it off.
+  USB serial cable and card reader, board, and during a job the step and progress. `DISPLAY=none` in `apollopi.txt` turns it off.
 - **Battery boards**: charge in the header and on the screen; flashing is refused below 20 %
   without the charger; at 2 % the Pi shuts down cleanly (a running flash is let finish). The Pi
   learns the battery's own curve over a full discharge.
