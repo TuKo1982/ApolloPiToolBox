@@ -11,7 +11,7 @@ Quartus; keep a library of cores per board on the SD card to reflash later; prep
 
 *A Pi Zero 2 W with the 2.13" e-paper status screen and a PiSugar 3 battery, next to a USB-Blaster clone.*
 
-**Current version: 0.5.5** (reference build). Downloads are on the [Releases](../../releases) page.
+**Current version: 0.5.6** (reference build). Downloads are on the [Releases](../../releases) page.
 Please report problems in [Issues](../../issues) with the board, the core and what the page or
 the log said.
 
@@ -153,6 +153,9 @@ write.
   result), when the battery is low or empty, when apolloupdate.com has a newer core for your
   board, and with the Pi's address after each start (tap it to open the page). "New private topic" picks a long random topic; subscribe to it in the ntfy app, then
   "Send a test". Off until a topic is set.
+- **Load a bitstream into the FPGA** (Tools): any `.rbf` or `.svf` (also `.gz`) runs from the
+  FPGA's memory until the next power cycle; the flash is not touched. A Quartus `.sof` must first be
+  converted to `.rbf` (File > Convert Programming Files).
 - **SD card files**: click the SD chip at the top for a small file manager of the library.
 - **Status screen**: Pi address and WiFi (or the access point and its password), USB-Blaster,
   USB serial cable and card reader, board, and during a job the step and progress. `DISPLAY=none` in `apollopi.txt` turns it off.
