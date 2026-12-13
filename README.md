@@ -11,7 +11,7 @@ Quartus; keep a library of cores per board on the SD card to reflash later; prep
 
 *A Pi Zero 2 W with the 2.13" e-paper status screen and a PiSugar 3 battery, next to a USB-Blaster clone.*
 
-**Current version: 0.5.6** (reference build). Downloads are on the [Releases](../../releases) page.
+**Current version: 0.5.7** (reference build). Downloads are on the [Releases](../../releases) page.
 Please report problems in [Issues](../../issues) with the board, the core and what the page or
 the log said.
 
@@ -166,13 +166,19 @@ write.
   Bluetooth off by default to save power, Raspberry Pi firmware update, restart and shut down.
 - **Themes** (palette icon): Automatic, Light, Dark, Workbench 1.3, Workbench 3.1, MagicWB,
   AmigaOS 4.1, X-Copy, The Settlers.
-- **HTTP API** for scripts:
+- **HTTP API v1** for scripts and other programs: a stable, versioned API under `/api/v1`, with
+  its OpenAPI 3.1 description served by the Pi (`/api/v1/openapi.json`) and a documentation page
+  (`http://apollopi.local/api/v1/docs`, linked in Settings > System). JSON in and out, errors as
+  `{"error": {"status", "code", "message"}}`, one job at a time (202 + the job when it starts,
+  409 `busy` while another runs), live log as Server-Sent Events. With a page password: HTTP Basic
+  auth (any user name, the password).
 
   ```
-  curl --data-binary @UNICORN_12877.jic 'http://apollopi.local/api/upload?name=UNICORN_12877.jic'
-  curl -X POST 'http://apollopi.local/api/flash?backup=1&verify=1'
-  curl -N http://apollopi.local/api/log          # live log (Server-Sent Events)
-  curl http://apollopi.local/api/status
+  curl --data-binary @UNICORN_12877.jic 'http://apollopi.local/api/v1/core?name=UNICORN_12877.jic&model=UniCorn'
+  curl -X POST 'http://apollopi.local/api/v1/flash?backup=1&verify=1'
+  curl http://apollopi.local/api/v1/job                 # progress and result
+  curl -N http://apollopi.local/api/v1/job/events       # live log (Server-Sent Events)
+  curl http://apollopi.local/api/v1/status
   ```
 
 ## Licence
