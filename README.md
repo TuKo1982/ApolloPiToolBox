@@ -11,7 +11,7 @@ Quartus; keep a library of cores per board on the SD card to reflash later; prep
 
 *A Pi Zero 2 W with the 2.13" e-paper status screen and a PiSugar 3 battery, next to a USB-Blaster clone.*
 
-**Current version: 0.5.9** (reference build). Downloads are on the [Releases](../../releases) page.
+**Current version: 0.6.0** (reference build). Downloads are on the [Releases](../../releases) page.
 Please report problems in [Issues](../../issues) with the board, the core and what the page or
 the log said.
 
@@ -164,7 +164,9 @@ write.
   USB serial cable and card reader, board, and during a job the step and progress. `DISPLAY=none` in `apollopi.txt` turns it off.
 - **Battery boards**: charge in the header and on the screen; flashing is refused below 20 %
   without the charger; at 2 % the Pi shuts down cleanly (a running flash is let finish). The Pi
-  learns the battery's own curve over a full discharge.
+  learns the battery's own curve over a full discharge. PiSugar 3: Settings > Power > "Stop charging
+  at" (60 to 90 %) keeps a battery that stays on the charger from sitting at 100 %; charging starts
+  again 5 % lower, and the header shows `80%=` while it is held.
 - **Settings** (gear icon): WiFi, page password, SSH (off by default, key only), HDMI and
   Bluetooth off by default to save power, Raspberry Pi firmware update, restart and shut down.
 - **Themes** (palette icon): Automatic, Light, Dark, Workbench 1.3, Workbench 3.1, MagicWB,
